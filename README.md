@@ -64,6 +64,11 @@ Using historical attendance data, this project applies **machine learning and da
 
 ---
 
+## Dataset used to this project
+https://www.kaggle.com/competitions/Cinema_Audience_Forecasting_challenge/data
+
+---
+
 👤 Author
 
 Nagavengadeshwaran S
