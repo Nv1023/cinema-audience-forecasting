@@ -1,9 +1,3 @@
-
----
-
-## 📦 `requirements.txt` (Clean & Correct)
-
-```txt
 numpy
 pandas
 matplotlib
